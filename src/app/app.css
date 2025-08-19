@@ -1,0 +1,6 @@
+ .button-container {
+      display: flex; /* Makes the container a flex container */
+      flex-direction: row; /* Arranges items in a row (default for flex) */
+      gap: 40px; /* Adds space between buttons (optional) */
+      /* You can also use justify-content for horizontal alignment (e.g., center, space-between) */
+    }
