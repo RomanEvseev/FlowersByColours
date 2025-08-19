@@ -63,7 +63,7 @@ export class App {
           item.farm + '.staticflickr.com/' + item.server + '/' + item.id + '_' +
           item.secret + '.jpg';
         console.log(photoURL);
-        this.bluePhotosURLs.push(photoURL);
+        this.bluePhotosURLs.push(photoURL);//
       }
     });
   }
